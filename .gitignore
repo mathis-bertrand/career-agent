@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/functional-plan/
+!/functional-plan/README.md
+!/functional-plan/agent-job-preferences/
+!/functional-plan/agent-job-preferences/plan-agent-job-preferences.md
+!/functional-plan/agent-master-cv/
+!/functional-plan/agent-master-cv/plan-agent-master-cv.md
+!/functional-plan/agent-root/
+!/functional-plan/agent-root/plan-agent-root.md
+!/functional-plan/linkedin-profile/
+!/functional-plan/linkedin-profile/plan-linkedin-profile.md
