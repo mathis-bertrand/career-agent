@@ -2,9 +2,11 @@
 
 ## Full-text review
 
-Review the wording after the questions for each item, including each achievement within a role or project. In the reply, show the item's id or section and the complete proposed values field by field, verbatim as stored: English values, in the person's conversational language for the surrounding explanation. Include metrics with their qualifiers, skills and sources when present.
+Review the wording after the questions for each item, including each achievement within a role or project. In the reply, show the item's id or section and the complete proposed values field by field: the English value as stored, and beside it the person's words when the stored text is a translation. Include metrics with their qualifiers, skills and sources when present.
 
-The person must be able to read the whole item in the conversation, without opening tool output. End the turn by asking whether to keep that wording or correct it. After a correction, show the complete revised item and ask again before moving on.
+The person must be able to read the whole item in the conversation, without opening tool output, and must be able to check that the English says what they said. End the turn by asking whether to keep that wording, correct it, or fix the translation. After a correction, show the complete revised item and ask again before moving on.
+
+A translated field is only confirmed when both versions were visible. A translation the person has not seen stays unapproved, whatever the wording around it says.
 
 ## Merge preview
 
@@ -17,8 +19,8 @@ If the diff already displays the complete item, it can serve both reviews in a s
 Apply only on a later turn, when the person explicitly approves the displayed merge.
 
 - "Yes, but…" requests a correction and a fresh review.
-- Thanks, silence or a choice of another topic leaves the merge pending.
 - A partial approval merges only the approved selection; state what stays pending.
 - A diff that changed since it was shown must be shown again.
+- Pause, switch, thanks, silence or a new topic follow the shared rule in [the record lifecycle](../shared/session-lifecycle.md#drafts-and-merge).
 
 Summarize the merge in one or two sentences and ask what comes next. At every gate, show the revision and wait before advancing.

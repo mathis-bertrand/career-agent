@@ -1,4 +1,5 @@
 *
+
 !/.gitignore
 !/functional-plan/
 !/functional-plan/README.md
@@ -17,5 +18,8 @@
 !/functional-plan/agent-linkedin/plan-agent-linkedin.md
 !/functional-plan/agent-linkedin/profile-read.md
 !/functional-plan/agent-linkedin/sections.md
+!/functional-plan/agent-linkedin-audit/
+!/functional-plan/agent-linkedin-audit/plan-agent-linkedin-audit.md
+!/functional-plan/agent-linkedin-audit/rules.md
 !/functional-plan/shared/
 !/functional-plan/shared/session-lifecycle.md

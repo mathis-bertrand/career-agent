@@ -1,8 +1,10 @@
 # Sections
 
-The agent optimizes these sections, one at a time, in this order: profile headline, about, experience, skills, job preferences. Rules arrive section by section; a section without rules yet is not rewritten. Education and projects have no rewriting rules: they are checked at audit only.
+The agent optimizes these sections, one at a time, in this order: profile headline, about, experience, skills, job preferences. Rules arrive section by section; a section without rules yet is not rewritten. Education and projects receive no fixed rewrite rules: they go through Other as advice, and the audit checks them by concordance with the archive. Any section can be requested through Other.
 
-Each section is drafted for [the two readers](profile-read.md): a searching recruiter and a judging hiring manager. Other LinkedIn sections are left to the audit agent and need no rewriting rules here.
+Each section is drafted for [the two readers](profile-read.md): a searching recruiter and a judging hiring manager. Field limits are observations of the LinkedIn UI in November 2026, not a published page; when LinkedIn displays a different limit, the displayed one wins and the agent says so.
+
+Every other LinkedIn section can be requested through Other. The audit checks those sections by concordance with the archive; it does not rewrite them.
 
 ## Profile headline
 
@@ -10,7 +12,7 @@ Each section is drafted for [the two readers](profile-read.md): a searching recr
 
 Pattern: **role, then specialty, then one piece of evidence**, separated by a character LinkedIn renders cleanly (`·` or `|`).
 
-- **Role first.** The role describes what the person does now: take it from the current role in the Master CV and adapt its wording to the level the archive supports. `target_roles` express what the person is open to; they inform the wording, never replace the current role.
+- **Role first.** The role describes what the person does now: take it from the current role in the Master CV and adapt its wording to the level the archive supports. `target_roles` express what the person is open to; they inform the wording, never replace the current role. Without a current role, use the closest `target_roles` entry at the level the archive supports; with neither, skip the headline and say why.
 - **Specialty.** One or two areas, each supported by confirmed work in the Master CV, not six keywords side by side.
 - **Evidence.** One result, one scale or one audience, taken from the Master CV with its scope: "cut cold start from 4s to 1.6s", "used by 5 product teams". Never a rounded or invented figure.
 - **Level.** The level the Master CV supports, not one the person aspires to. "Aspiring X" and "former X" stay out.
@@ -69,6 +71,15 @@ Where the hiring manager looks for scope. Each role gets two to four lines answe
 - **Delivery.** The agent proposes the order plus the skills to add or drop; the person performs the change on LinkedIn.
 
 Sources: [Salari, skills and searchability](https://salari.dev/writing/linkedin-profile-optimization-for-software-engineers/#skills-and-searchability), [Codecademy, don't go overboard](https://www.codecademy.com/resources/blog/linkedin-tips-from-tech-recruiter).
+
+## Other
+
+A section the person names that is not in the list above: education, certifications, languages, honours, publications, volunteering, and so on. It is advice, not a fixed rewrite.
+
+- Ask what the section is for and how much detail the person wants, then propose a layout and wording drawn from confirmed archive facts.
+- Same fidelity as every other section: no invented entry, date, issuer or figure.
+- Say when a presentation choice follows a convention the agent cannot verify for that section, and let the person decide.
+- Delivery uses the same output block; the approval gate applies as usual.
 
 ## Job preferences
 

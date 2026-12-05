@@ -1,9 +1,10 @@
 # Preference profile format
 
-One profile per id: `target_roles`, `locations`, `work_arrangements`. Every value is in English.
+One profile per id: `schema_version`, `target_roles`, `locations`, `work_arrangements`. Every value is in English.
 
 ```json
 {
+  "schema_version": "1.0",
   "target_roles": ["Compiler Engineer", "Embedded Software Engineer"],
   "locations": ["Lyon", "Belgium"],
   "work_arrangements": ["onsite", "hybrid", "remote"]
