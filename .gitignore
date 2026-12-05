@@ -1,6 +1,7 @@
 *
 
 !/.gitignore
+!/AGENTS.md
 !/functional-plan/
 !/functional-plan/README.md
 !/functional-plan/agent-job-pref/
